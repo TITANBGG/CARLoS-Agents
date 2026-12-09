@@ -1,0 +1,36 @@
+{
+  "phase": "A3_physics_and_sensor_limits",
+  "timestamp_utc": "2026-12-09T17:03:52.909153+00:00",
+  "git": {
+    "commit": "294f26c88a2e878d279d0b3524a18081312cef26",
+    "branch": "characterization-tests",
+    "dirty": true
+  },
+  "tunneling_speeds_mph": [
+    10,
+    20,
+    30,
+    32,
+    34,
+    35,
+    40,
+    50,
+    75,
+    100,
+    125,
+    150
+  ],
+  "tunneling_radii_ft": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "tunneling_phases": 100,
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.2.3",
+    "numpy": "2.4.3"
+  }
+}
