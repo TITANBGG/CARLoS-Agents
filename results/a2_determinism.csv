@@ -1,0 +1,20 @@
+git_commit,test_id,subject,match_or_pass,metric_name,metric_value,notes
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_1_same_seed_obstacles,seed=0,True,obstacle_hash_match,aced9192ffdb81d5==aced9192ffdb81d5,Obstacles identical for repeated __init__(seed)
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_1_same_seed_obstacles,seed=1,True,obstacle_hash_match,1aeed4ced1b6ce0c==1aeed4ced1b6ce0c,Obstacles identical for repeated __init__(seed)
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_1_same_seed_obstacles,seed=2,True,obstacle_hash_match,a98ad8389d31d906==a98ad8389d31d906,Obstacles identical for repeated __init__(seed)
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_1_same_seed_obstacles,seed=3,True,obstacle_hash_match,ec4d0fc932067954==ec4d0fc932067954,Obstacles identical for repeated __init__(seed)
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_1_same_seed_obstacles,seed=4,True,obstacle_hash_match,4425dd0ce4ec63de==4425dd0ce4ec63de,Obstacles identical for repeated __init__(seed)
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_2_100_seeds_unique_layouts,seeds=0..99,True,unique_layout_count,100,Distinct obstacle configurations across 100 seeds (0..99)
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_3_trajectory_determinism,PPO_Hard_seed=0,True,steps_and_hash,"steps=43,h1=5bd6cd4bea11d6cd,h2=5bd6cd4bea11d6cd",Step-by-step exact trajectory equality
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_3_trajectory_determinism,PPO_Hard_seed=1,True,steps_and_hash,"steps=9,h1=a1626922b37cc753,h2=a1626922b37cc753",Step-by-step exact trajectory equality
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_3_trajectory_determinism,SAC_Hard_seed=0,True,steps_and_hash,"steps=42,h1=5dc99f777b46fe9e,h2=5dc99f777b46fe9e",Step-by-step exact trajectory equality
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_3_trajectory_determinism,SAC_Hard_seed=1,True,steps_and_hash,"steps=98,h1=7314f23ac34505d7,h2=7314f23ac34505d7",Step-by-step exact trajectory equality
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_3_trajectory_determinism,DDPG_Hard_seed=0,True,steps_and_hash,"steps=42,h1=8774ff73df820b2e,h2=8774ff73df820b2e",Step-by-step exact trajectory equality
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_3_trajectory_determinism,DDPG_Hard_seed=1,True,steps_and_hash,"steps=102,h1=3089392a38bd4feb,h2=3089392a38bd4feb",Step-by-step exact trajectory equality
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_4_reset_seed_scope,"init_seed=0,reset_seeds=[1,2,1]",True,obstacles_unchanged_spawn_changes,obs_same=True;spawn_diff=True;spawn_repeat=True,reset(seed) only changes initial vehicle pose/speed; obstacles remain fixed from __init__
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_5_global_rng_side_effect,env1(seed=0)+env2(seed=1),True,cross_env_leak,obstacles_unchanged=True;unseeded_reset_changed=True,Global random/np.random mutation in env2.__init__ leaks into env1.reset(seed=None)
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_6_single_vs_multiprocess,PPO_Hard_seed=0,True,trajectory_hash_match,5bd6cd4bea11d6cd==5bd6cd4bea11d6cd,Single process vs 4-worker ProcessPoolExecutor parity
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_6_single_vs_multiprocess,PPO_Hard_seed=1,True,trajectory_hash_match,a1626922b37cc753==a1626922b37cc753,Single process vs 4-worker ProcessPoolExecutor parity
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_6_single_vs_multiprocess,PPO_Hard_seed=2,True,trajectory_hash_match,ac0855bbfc64b47c==ac0855bbfc64b47c,Single process vs 4-worker ProcessPoolExecutor parity
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_6_single_vs_multiprocess,PPO_Hard_seed=3,True,trajectory_hash_match,413d498d93ad4995==413d498d93ad4995,Single process vs 4-worker ProcessPoolExecutor parity
+7223cf8d90a5ec39434b2b590bc5dadfc49a99b1,A2_6_single_vs_multiprocess,PPO_Hard_seed=4,True,trajectory_hash_match,601b70d456607070==601b70d456607070,Single process vs 4-worker ProcessPoolExecutor parity

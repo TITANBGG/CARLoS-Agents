@@ -1,0 +1,25 @@
+{
+  "phase": "A2_determinism_and_correctness",
+  "timestamp_utc": "2026-12-09T16:45:28.850838+00:00",
+  "git": {
+    "commit": "7223cf8d90a5ec39434b2b590bc5dadfc49a99b1",
+    "branch": "characterization-tests",
+    "dirty": true
+  },
+  "dev_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "unique_layout_seeds_range": "0..99 (100 seeds; locked test seeds 100..104 excluded)",
+  "deterministic": true,
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.2.3",
+    "numpy": "2.4.3"
+  }
+}
