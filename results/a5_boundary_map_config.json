@@ -1,0 +1,53 @@
+{
+  "phase": "A5_boundary_map",
+  "timestamp_utc": "2026-12-09T17:12:41.863517+00:00",
+  "git": {
+    "commit": "3a4413e56c3d6e10b4370d87fdf70e4007583f32",
+    "branch": "characterization-tests",
+    "dirty": true
+  },
+  "lane_widths_ft": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "num_obstacles": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "dev_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    "ppo_carlos_agent_Stage1_Easy.zip",
+    "ppo_carlos_agent_Stage2_Medium.zip",
+    "ppo_carlos_agent_Stage3_Hard.zip",
+    "sac_carlos_agent_Stage1_Easy.zip",
+    "sac_carlos_agent_Stage2_Medium.zip",
+    "sac_carlos_agent_Stage3_Hard.zip",
+    "ddpg_carlos_agent_Stage1_Easy.zip",
+    "ddpg_carlos_agent_Stage2_Medium.zip",
+    "ddpg_carlos_agent_Stage3_Hard.zip"
+  ],
+  "total_episodes": 1575,
+  "deterministic": true,
+  "workers": 8,
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.2.3",
+    "numpy": "2.4.3"
+  }
+}
