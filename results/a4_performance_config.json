@@ -1,0 +1,34 @@
+{
+  "phase": "A4_performance_and_cost",
+  "timestamp_utc": "2026-12-09T17:05:08.675271+00:00",
+  "git": {
+    "commit": "124064356c472f897d5344b9db68f90cf023e141",
+    "branch": "characterization-tests",
+    "dirty": true
+  },
+  "dev_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hardware": {
+    "cpu_count_logical": 16,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu",
+    "stable_baselines3": "2.7.1"
+  },
+  "steady_bench_steps": 500,
+  "profile_steps": 500,
+  "scaling_workers": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "scaling_tasks": 16,
+  "scaling_steps_per_task": 100,
+  "ppo_train_microbench_steps": 2048
+}

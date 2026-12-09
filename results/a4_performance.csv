@@ -1,0 +1,17 @@
+git_commit,category,label,workers,steps,wall_sec,steps_per_sec,ms_per_step,extra
+124064356c472f897d5344b9db68f90cf023e141,single_worker_throughput,random,1,500,13.968,35.796,27.936,"init_s=0.006,load_s=0.000,dev_ep_mean_s=0.368,dev_ep_mean_steps=14.0"
+124064356c472f897d5344b9db68f90cf023e141,single_worker_throughput,ppo,1,500,16.7767,29.803,33.553,"init_s=0.002,load_s=1.594,dev_ep_mean_s=1.113,dev_ep_mean_steps=36.0"
+124064356c472f897d5344b9db68f90cf023e141,multi_worker_scaling,workers_1,1,1600,44.3646,36.065,27.728,speedup=1.00x
+124064356c472f897d5344b9db68f90cf023e141,multi_worker_scaling,workers_2,2,1600,32.3019,49.533,20.189,speedup=1.37x
+124064356c472f897d5344b9db68f90cf023e141,multi_worker_scaling,workers_4,4,1600,21.5571,74.221,13.473,speedup=2.06x
+124064356c472f897d5344b9db68f90cf023e141,multi_worker_scaling,workers_8,8,1600,18.3636,87.129,11.477,speedup=2.42x
+124064356c472f897d5344b9db68f90cf023e141,ppo_train_microbench,DummyVecEnv_n1,1,2048,60.5008,33.851,29.541,"n_epochs=10,batch=128,net=[128,128]"
+124064356c472f897d5344b9db68f90cf023e141,ppo_train_microbench,SubprocVecEnv_n4,4,2048,20.1061,101.86,9.817,"n_epochs=10,batch=128,net=[128,128]"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,grid_1050_200steps_1worker,1,210000,7046.23,29.803,33.553,"est_min=117.44,est_hr=1.96"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,grid_1050_200steps_8workers,8,210000,2410.22,87.129,11.477,"est_min=40.17,est_hr=0.67"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,grid_1050_600steps_1worker,1,630000,21138.69,29.803,33.553,"est_min=352.31,est_hr=5.87"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,grid_1050_600steps_8workers,8,630000,7230.66,87.129,11.477,"est_min=120.51,est_hr=2.01"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,a5_35x5x9_worst200steps_1worker,1,315000,10569.34,29.803,33.553,"est_min=176.16,est_hr=2.94"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,a5_35x5x9_worst200steps_8workers,8,315000,3615.33,87.129,11.477,"est_min=60.26,est_hr=1.00"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,finetune_350k_1env,1,350000,10339.49,33.851,29.541,"est_min=172.32,est_hr=2.87"
+124064356c472f897d5344b9db68f90cf023e141,cost_estimate,finetune_350k_4envs,4,350000,3436.1,101.86,9.817,"est_min=57.27,est_hr=0.95"
