@@ -1,11 +1,11 @@
 from src.point import Point
 from src.lane import Lane
-from tkinter import filedialog
 from src.vehicle import Vehicle
 from src.sensor_array import SensorArray
 
 def load_lane_from_file(file_path: str = None) -> tuple[list[Point], float, bool]:
     if file_path is None:
+        from tkinter import filedialog
         file_path = filedialog.askopenfilename(
             filetypes=[("Text files", "*.txt"), ("All files", "*.*")]
         )
@@ -42,6 +42,7 @@ def save_layout_to_file(
     filename: str, ctrl_pts: list, closed_loop: bool, lane_width: float
 ) -> None:
     if filename is None:
+        from tkinter import filedialog
         filename = filedialog.asksaveasfilename(
             filetypes=[("Text files", "*.txt"), ("All files", "*.*")]
         )
@@ -60,6 +61,7 @@ def save_layout_to_file(
 
 def save_vehicle_setup(filename: str, save_data: str):
     if filename is None:
+        from tkinter import filedialog
         filename = filedialog.asksaveasfilename(
             filetypes=[("Text files", "*.txt"), ("All files", "*.*")]
         )
@@ -76,6 +78,7 @@ def save_vehicle_setup(filename: str, save_data: str):
 
 def load_vehicle_setup_from_file(file_path: str = None) -> dict:
     if file_path is None:
+        from tkinter import filedialog
         file_path = filedialog.askopenfilename(
             filetypes=[("Text files", "*.txt"), ("All files", "*.*")]
         )

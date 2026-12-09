@@ -1,0 +1,37 @@
+{
+  "phase": "A1_smoke_test",
+  "timestamp_utc": "2026-12-09T16:39:30.140361+00:00",
+  "git": {
+    "commit": "900ec30c824d06f519610af60613b3676fd6179d",
+    "branch": "characterization-tests",
+    "dirty": true
+  },
+  "seed": 0,
+  "lane_width_ft": 12,
+  "num_obstacles": 6,
+  "deterministic": true,
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.10.0+cpu",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.2.3",
+    "numpy": "2.4.3",
+    "mplbackend": "Agg",
+    "sdl_videodriver": "dummy"
+  },
+  "checkpoints": [
+    "ppo_carlos_agent_Stage1_Easy.zip",
+    "ppo_carlos_agent_Stage2_Medium.zip",
+    "ppo_carlos_agent_Stage3_Hard.zip",
+    "ppo_carlos_agent.zip",
+    "sac_carlos_agent_Stage1_Easy.zip",
+    "sac_carlos_agent_Stage2_Medium.zip",
+    "sac_carlos_agent_Stage3_Hard.zip",
+    "sac_carlos_agent.zip",
+    "ddpg_carlos_agent_Stage1_Easy.zip",
+    "ddpg_carlos_agent_Stage2_Medium.zip",
+    "ddpg_carlos_agent_Stage3_Hard.zip",
+    "ddpg_carlos_agent.zip"
+  ]
+}

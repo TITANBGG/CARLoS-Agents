@@ -1,0 +1,13 @@
+git_commit,seed,lane_width_ft,num_obstacles,algorithm,stage,checkpoint,load_ok,episode_ok,steps,total_reward,terminal_event,terminated,truncated,final_in_lane,final_in_motion,final_collision,final_safety_margin,duration_sec,error
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,PPO,Stage1_Easy,ppo_carlos_agent_Stage1_Easy.zip,True,True,44,60.0,lane_violation,True,False,False,True,False,-2.167793,12.6312,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,PPO,Stage2_Medium,ppo_carlos_agent_Stage2_Medium.zip,True,True,43,58.5,lane_violation,True,False,False,True,False,-0.229258,1.508,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,PPO,Stage3_Hard,ppo_carlos_agent_Stage3_Hard.zip,True,True,43,58.5,lane_violation,True,False,False,True,False,-0.257547,1.6511,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,PPO,Final,ppo_carlos_agent.zip,True,True,43,58.5,lane_violation,True,False,False,True,False,-0.257547,1.5255,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,SAC,Stage1_Easy,sac_carlos_agent_Stage1_Easy.zip,True,True,44,60.0,lane_violation,True,False,False,True,False,-1.557228,1.4977,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,SAC,Stage2_Medium,sac_carlos_agent_Stage2_Medium.zip,True,True,43,58.5,lane_violation,True,False,False,True,False,-3.072502,1.5455,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,SAC,Stage3_Hard,sac_carlos_agent_Stage3_Hard.zip,True,True,42,57.0,lane_violation,True,False,False,True,False,-1.052736,1.63,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,SAC,Final,sac_carlos_agent.zip,True,True,42,57.0,lane_violation,True,False,False,True,False,-1.052736,1.7065,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,DDPG,Stage1_Easy,ddpg_carlos_agent_Stage1_Easy.zip,True,True,44,60.0,lane_violation,True,False,False,True,False,-3.599035,1.4949,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,DDPG,Stage2_Medium,ddpg_carlos_agent_Stage2_Medium.zip,True,True,40,54.0,lane_violation,True,False,False,True,False,-0.763592,1.3221,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,DDPG,Stage3_Hard,ddpg_carlos_agent_Stage3_Hard.zip,True,True,42,57.0,lane_violation,True,False,False,True,False,-1.703375,1.3574,
+900ec30c824d06f519610af60613b3676fd6179d,0,12,6,DDPG,Final,ddpg_carlos_agent.zip,True,True,42,57.0,lane_violation,True,False,False,True,False,-1.703375,1.5351,
