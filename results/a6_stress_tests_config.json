@@ -1,0 +1,42 @@
+{
+  "phase": "A6_edge_cases_and_stress_tests",
+  "timestamp_utc": "2026-12-09T17:21:09.739338+00:00",
+  "git": {
+    "commit": "d4c7bc26751ded394fbd8669df347e68c644d42d",
+    "branch": "characterization-tests",
+    "dirty": true
+  },
+  "dev_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "extreme_obs_counts": [
+    0,
+    15,
+    20
+  ],
+  "narrow_lane_widths_ft": [
+    8,
+    6,
+    4
+  ],
+  "spawn_overlap_trials_per_obs_count": 200,
+  "long_episode_max_steps": 600,
+  "noise_stds_ft": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    5.0
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu",
+    "stable_baselines3": "2.7.1",
+    "gymnasium": "1.2.3",
+    "numpy": "2.4.3"
+  }
+}
