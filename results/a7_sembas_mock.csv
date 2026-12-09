@@ -1,0 +1,3 @@
+git_commit,scenario_idx,lane_width_ft,num_obstacles,speed_mph,steps,passed_sent,terminal_event,server_received_cls,server_ndim
+c735dd026fad83b0895949f53ef2cb7ad40b4bcd,0,12.0,4,25.0,47,False,lane_violation,False,3
+c735dd026fad83b0895949f53ef2cb7ad40b4bcd,1,14.0,6,35.0,34,False,lane_violation,False,3

@@ -1,0 +1,28 @@
+{
+  "phase": "A7_sembas_mock_integration",
+  "timestamp_utc": "2026-12-09T17:33:50.224446+00:00",
+  "git": {
+    "commit": "c735dd026fad83b0895949f53ef2cb7ad40b4bcd",
+    "branch": "characterization-tests",
+    "dirty": true
+  },
+  "host": "127.0.0.1",
+  "port": 2000,
+  "ndim": 3,
+  "scenarios": [
+    [
+      12.0,
+      4.0,
+      25.0
+    ],
+    [
+      14.0,
+      6.0,
+      35.0
+    ]
+  ],
+  "environment": {
+    "python": "3.13.9",
+    "torch": "2.10.0+cpu"
+  }
+}
